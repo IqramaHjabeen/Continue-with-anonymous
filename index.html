@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <title>Authentication</title>
+</head>
+<body>
+
+     <div class="card">
+    <h1>Auth Portal</h1>
+    <p class="subtitle">Sign up, log in, or use guest mode.</p>
+
+    <label for="username">Username</label>
+    <input id="username" type="text" placeholder="Your username (optional)" />
+
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="example@mail.com" />
+
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Minimum 6 characters" />
+
+    <div class="btn-row">
+      <button id="signupBtn" class="primary">Sign Up</button>
+      <button id="loginBtn" class="outline">Login</button>
+      <button id="googleBtn" class="google">Google</button>
+      <button id="guestBtn" class="guest">Guest Mode</button>
+      <button id="guestBtn" class="github">Github Mode</button>
+    </div>
+  </div>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
